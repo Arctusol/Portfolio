@@ -1,90 +1,134 @@
 {
   "navigation": {
     "home": "Accueil",
+    "about": "À propos",
     "projects": "Projets",
+    "stack": "Stack",
     "services": "Services",
     "skills": "Compétences",
-    "contact": "Contact"
+    "contact": "Contact",
+    "contact_cta": "Contact"
   },
   "hero": {
-    "_title": "Solutions Digitales & Innovantes",
-    "_subtitle": "Expert en Data Analyse, IA Générative & Automatisation",
-    "title": "Bienvenue sur mon profil",
-    "subtitle": "Je m'appelle Antonin, expert en intelligence artificielle et en science des données. Passionné par l'innovation technologique, j'ai développé de nombreuses solutions basées sur l'IA générative pour transformer des idées complexes en applications concrètes et efficaces.",
+    "title": "Antonin Bourdelle",
+    "role": "AI Operation Specialist",
+    "tagline": "Je conçois et déploie des agents IA de bout en bout — du cadrage du use case à la mise en production.",
+    "quote": "\"Que je grimpe une falaise ou un dataset, ma mission est la même : optimiser chaque mouvement.\" 🧗‍♂️",
+    "scroll_down": "Défiler vers le bas",
     "cta": {
-      "services": "Découvrir mes services",
-      "contact": "Me contacter"
+      "projects": "Voir mes projets",
+      "contact": "Me contacter",
+      "services": "Découvrir mes services"
     }
   },
-  "services": {
-    "title": "Mes services",
-    "description": "Découvrez ma gamme de services et mon expertise",
-    "list": {
-      "cloud": {
-        "title": "Solutions Cloud Azure",
-        "description": "Implémentation et gestion de solutions cloud Azure",
-        "features": {
-          "webapps": "Azure Web Apps & Functions",
-          "cognitive": "Services Cognitifs & OCR",
-          "infrastructure": "Infrastructure Cloud",
-          "containers": "Machines Virtuelles & Containers"
-        }
+  "about": {
+    "title": "À propos",
+    "narrative": "Passé de l'optimisation des processus internes au déploiement d'agents IA en production pour des clients, j'accompagne aujourd'hui les entreprises dans la conception, le développement et la mise en production de solutions d'intelligence artificielle sur mesure. De l'identification du use case jusqu'au suivi post-déploiement, je m'assure que chaque projet crée une valeur mesurable.",
+    "services": {
+      "agents": {
+        "title": "Agents conversationnels",
+        "description": "Connectés aux données et outils métier de l'entreprise"
       },
-      "scraping": {
-        "title": "Data Scraping & Automatisation",
-        "description": "Extraction de données et automatisation de flux",
-        "features": {
-          "extraction": "Extraction de données web",
-          "cleaning": "Nettoyage et traitement des données",
-          "integration": "Intégration API",
-          "automation": "Automatisation des tâches"
-        }
+      "callbots": {
+        "title": "Callbots & assistants vocaux",
+        "description": "Intégrés à l'infrastructure téléphonique existante"
       },
-      "data": {
-        "title": "Analyse & Visualisation de données",
-        "description": "Solutions de business intelligence et visualisation de données",
-        "features": {
-          "dashboards": "Tableaux de bord interactifs",
-          "reports": "Rapports automatisés",
-          "visualizations": "Visualisations de données",
-          "kpis": "Suivi et analyse des KPIs"
-        }
+      "apps": {
+        "title": "Applications IA sur mesure",
+        "description": "Boostées à l'IA générative pour des résultats concrets"
       },
-      "ai": {
-        "title": "Solutions IA",
-        "description": "Solutions et intégrations IA personnalisées",
-        "features": {
-          "agents": "Agents IA & Assistants",
-          "voice": "Solutions vocales",
-          "automation": "Automatisation par IA",
-          "decision": "Systèmes d'aide à la décision"
-        }
-      },
-      "growth": {
-        "title": "Prospection & Automatisation",
-        "description": "Croissance commerciale et automatisation des processus",
-        "features": {
-          "scraping": "Génération de leads",
-          "campaigns": "Campagnes marketing",
-          "conversion": "Optimisation des conversions",
-          "segmentation": "Segmentation client"
-        }
-      },
-      "crm": {
-        "title": "CRM & Gestion de projet",
-        "description": "Implémentation et optimisation CRM",
-        "features": {
-          "agile": "Gestion de projet Agile",
-          "training": "Formation des équipes",
-          "audit": "Audit des processus",
-          "optimization": "Optimisation des workflows"
-        }
+      "cadrage": {
+        "title": "Cadrage & conduite du changement",
+        "description": "Identification des use cases et accompagnement des équipes"
       }
+    },
+    "sectors_title": "Secteurs d'intervention",
+    "sectors": {
+      "tourisme": "Tourisme",
+      "edition_logicielle": "Édition logicielle",
+      "nutraceutique": "Nutraceutique",
+      "distribution": "Distribution",
+      "investissement_public": "Investissement public"
+    },
+    "genial_mention": "Actuellement chez",
+    "genial_suffix": "(Generative IA Lab)"
+  },
+  "genialProjects": {
+    "title": "Projets & Réalisations",
+    "description": "Des agents IA déployés en production pour des cas d'usage concrets",
+    "filters": {
+      "all": "Tous",
+      "agent": "Agent",
+      "callbot": "Callbot",
+      "app": "App IA"
+    },
+    "types": {
+      "agent": "Agent",
+      "callbot": "Callbot",
+      "app": "App IA"
+    },
+    "sectors": {
+      "edition_logicielle": "Édition logicielle",
+      "investissement_public": "Investissement public",
+      "nutraceutique": "Nutraceutique",
+      "tourisme": "Tourisme",
+      "distribution": "Distribution",
+      "produit_interne": "Produit interne"
+    },
+    "agentCommercial": {
+      "title": "Agent commercial IA pour éditeur SaaS B2B",
+      "description": "Conception et déploiement d'un agent conversationnel connecté au CRM Salesforce pour assister les commerciaux dans la qualification de leads et la génération de propositions.",
+      "result": "Déployé en production en 6 semaines"
+    },
+    "moteurRecherche": {
+      "title": "Moteur de recherche IA pour investissement public",
+      "description": "Chatbot et moteur de réponse intelligent sur base documentaire deeptech, permettant aux analystes d'explorer et synthétiser des dossiers d'investissement complexes.",
+      "result": "Réduction de 70% du temps de recherche documentaire"
+    },
+    "assistantScientifique": {
+      "title": "Assistant scientifique pour nutraceutique",
+      "description": "Agent CTS de génération automatique de fiches techniques à partir de corpus scientifique, accélérant le processus de mise sur le marché de compléments alimentaires.",
+      "result": "Génération de fiches techniques en quelques minutes vs plusieurs heures"
+    },
+    "tripPlanner": {
+      "title": "Trip planner IA pour voyagiste",
+      "description": "Agent conversationnel B2C connecté au catalogue produit avec SERP intégrée, assistant les voyageurs dans la planification personnalisée de séjours.",
+      "result": "Expérience de recherche personnalisée en temps réel"
+    },
+    "agentSupportIT": {
+      "title": "Agent support IT pour réseau hôtelier",
+      "description": "Chatbot de ticketing et résolution autonome connecté aux outils internes, réduisant la charge du support informatique pour un réseau de plusieurs dizaines d'hôtels.",
+      "result": "Résolution autonome de 40% des tickets niveau 1"
+    },
+    "callbotDistribution": {
+      "title": "Callbot service client pour grande distribution",
+      "description": "Arbre décisionnel vocal intégré à l'infrastructure téléphonique existante, gérant les demandes courantes des clients en autonomie complète.",
+      "result": "Prise en charge automatique de 60% des appels entrants"
+    },
+    "photobank": {
+      "title": "Photobank IA et agent traduction",
+      "description": "Refonte d'une banque d'images avec tagging IA automatique et agent de traduction multilingue, optimisant la gestion d'assets pour un acteur du tourisme international.",
+      "result": "Tagging automatique et traduction en 5 langues"
+    },
+    "onboarding": {
+      "title": "Plateforme d'onboarding IA",
+      "description": "Feature produit interne : parcours de première connexion personnalisé pour la Factory Genial, guidant les nouveaux utilisateurs à travers les fonctionnalités de la plateforme.",
+      "result": "Réduction de 50% du temps de prise en main"
+    }
+  },
+  "stack": {
+    "title": "Stack technique",
+    "description": "Les technologies que j'utilise au quotidien pour concevoir et déployer des solutions IA",
+    "categories": {
+      "ai": "IA & Orchestration",
+      "dev": "Développement",
+      "data": "Data & Infrastructure",
+      "llmops": "LLMOps & Observabilité"
     }
   },
   "projects": {
-    "title": "Mes derniers projets",
-    "description": "Découvrez mes travaux et réalisations récents",
+    "title": "Side Projects",
+    "description": "Projets personnels et explorations techniques",
     "date": "Date",
     "categories": {
       "title": "Catégories",
@@ -177,7 +221,7 @@
     "ai_call_bot": {
       "title": "AI Call Bot",
       "description": "Solution innovante de prospection automatisée utilisant l'IA conversationnelle et la synthèse vocale pour des appels naturels et efficaces.",
-      "longDescription": "Plateforme de prospection téléphonique automatisée combinant des technologies de pointe en IA conversationnelle, synthèse vocale et reconnaissance vocale. Le système permet des interactions naturelles et personnalisées avec les prospects, optimisant le processus de prospection tout en maintenant une approche humaine.",
+      "longDescription": "Plateforme de prospection téléphonique automatisée combinant des technologies de pointe en IA conversationnelle, synthèse vocale et reconnaissance vocale.",
       "images": {
         "dashboard": {
           "alt": "Dashboard de gestion des appels",
@@ -204,7 +248,7 @@
     "spendwise": {
       "title": "SpendWise",
       "description": "Outil de gestion budgétaire personnel avec intégration Azure Document pour l'analyse des relevés bancaires et tickets de caisse.",
-      "longDescription": "Solution innovante de gestion financière personnelle utilisant l'IA pour automatiser la catégorisation des dépenses et générer des insights pertinents sur les habitudes de consommation.",
+      "longDescription": "Solution innovante de gestion financière personnelle utilisant l'IA pour automatiser la catégorisation des dépenses.",
       "images": {
         "dashboard": {
           "alt": "Dashboard principal",
@@ -232,7 +276,7 @@
     "mac_pai": {
       "title": "Mac-P'AI",
       "description": "Plateforme proposant des agents autonomes pour automatiser les tâches et optimiser les processus décisionnels en temps réel.",
-      "longDescription": "Système avancé d'agents autonomes basé sur l'IA, capable d'automatiser des tâches complexes et d'optimiser les processus de prise de décision en temps réel. Intégration de technologies d'IA de pointe.",
+      "longDescription": "Système avancé d'agents autonomes basé sur l'IA, capable d'automatiser des tâches complexes.",
       "images": {
         "agents": {
           "alt": "Vue des agents",
@@ -261,9 +305,77 @@
       ]
     }
   },
+  "services": {
+    "title": "Mes services",
+    "description": "Découvrez ma gamme de services et mon expertise",
+    "list": {
+      "cloud": {
+        "title": "Solutions Cloud Azure",
+        "description": "Implémentation et gestion de solutions cloud Azure",
+        "features": {
+          "webapps": "Azure Web Apps & Functions",
+          "cognitive": "Services Cognitifs & OCR",
+          "infrastructure": "Infrastructure Cloud",
+          "containers": "Machines Virtuelles & Containers"
+        }
+      },
+      "scraping": {
+        "title": "Data Scraping & Automatisation",
+        "description": "Extraction de données et automatisation de flux",
+        "features": {
+          "extraction": "Extraction de données web",
+          "cleaning": "Nettoyage et traitement des données",
+          "integration": "Intégration API",
+          "automation": "Automatisation des tâches"
+        }
+      },
+      "data": {
+        "title": "Analyse & Visualisation de données",
+        "description": "Solutions de business intelligence et visualisation de données",
+        "features": {
+          "dashboards": "Tableaux de bord interactifs",
+          "reports": "Rapports automatisés",
+          "visualizations": "Visualisations de données",
+          "kpis": "Suivi et analyse des KPIs"
+        }
+      },
+      "ai": {
+        "title": "Solutions IA",
+        "description": "Solutions et intégrations IA personnalisées",
+        "features": {
+          "agents": "Agents IA & Assistants",
+          "voice": "Solutions vocales",
+          "automation": "Automatisation par IA",
+          "decision": "Systèmes d'aide à la décision"
+        }
+      },
+      "growth": {
+        "title": "Prospection & Automatisation",
+        "description": "Croissance commerciale et automatisation des processus",
+        "features": {
+          "scraping": "Génération de leads",
+          "campaigns": "Campagnes marketing",
+          "conversion": "Optimisation des conversions",
+          "segmentation": "Segmentation client"
+        }
+      },
+      "crm": {
+        "title": "CRM & Gestion de projet",
+        "description": "Implémentation et optimisation CRM",
+        "features": {
+          "agile": "Gestion de projet Agile",
+          "training": "Formation des équipes",
+          "audit": "Audit des processus",
+          "optimization": "Optimisation des workflows"
+        }
+      }
+    }
+  },
   "contact": {
     "title": "Contact",
     "description": "Travaillons ensemble sur votre prochain projet",
+    "accroche": "Un projet IA en tête ? Discutons-en.",
+    "social_label": "LinkedIn & GitHub",
     "social": {
       "linkedin": "Connectons nous sur LinkedIn pour échanger sur votre projet",
       "github": "",

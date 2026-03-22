@@ -2,9 +2,10 @@ import { useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import HeroSection from "@/components/sections/HeroSection";
-import ServicesSection from "@/components/sections/ServicesSection";
+import AboutSection from "@/components/sections/AboutSection";
+import GenialProjectsSection from "@/components/sections/GenialProjectsSection";
 import ProjectsSection from "@/components/sections/ProjectsSection";
-import SkillsSection from "@/components/sections/SkillsSection";
+import StackSection from "@/components/sections/StackSection";
 import ContactSection from "@/components/sections/ContactSection";
 
 const Index = () => {
@@ -15,7 +16,6 @@ const Index = () => {
     if (section) {
       const element = document.getElementById(section);
       if (element) {
-        // Small delay to ensure everything is rendered
         setTimeout(() => {
           element.scrollIntoView({ behavior: 'smooth' });
         }, 100);
@@ -27,9 +27,10 @@ const Index = () => {
     <div className="min-h-screen">
       <Navigation />
       <HeroSection />
+      <AboutSection />
+      <GenialProjectsSection />
       <ProjectsSection />
-      <SkillsSection />
-      <ServicesSection />
+      <StackSection />
       <ContactSection />
     </div>
   );
