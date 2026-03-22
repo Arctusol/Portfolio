@@ -1,26 +1,48 @@
-import { BrainCircuit, Cloud, Database, Code, Layout, Terminal, Network, FileCode, Bot } from 'lucide-react';
+import { Cloud, Code, FileCode, Bot, Workflow, Eye } from 'lucide-react';
 import { SkillWithUseCases } from '../types/skills';
 
 export const skillsData: SkillWithUseCases[] = [
   {
-    category: "Développement Backend",
-    icon: Code,
-    name: "Backend Stack",
+    category: "IA & Agents",
+    icon: Bot,
+    name: "AI Solutions",
     useCases: [
       {
-        description: "APIs haute performance FastAPI",
-        projectCount: 5,
-        details: "REST, WebSockets, architectures microservices"
+        description: "Intégrations LLM avancées",
+        projectCount: 10,
+        details: "OpenAI, Anthropic, Mistral, modèles personnalisés"
       },
       {
-        description: "Automatisation Python",
-        projectCount: 9,
-        details: "Scripts, web scraping, intégrations"
+        description: "Agents IA & Multi-agents",
+        projectCount: 8,
+        details: "LangChain, n8n, MCP, orchestration de workflows"
       },
       {
-        description: "Solutions Cloud Native",
-        projectCount: 5,
-        details: "Azure, Docker, Kubernetes"
+        description: "RAG & Vector Search",
+        projectCount: 7,
+        details: "Qdrant, Supabase, ChromaDB, pipelines documentaires"
+      }
+    ]
+  },
+  {
+    category: "Orchestration & Automatisation",
+    icon: Workflow,
+    name: "Orchestration",
+    useCases: [
+      {
+        description: "Workflows multi-agents",
+        projectCount: 6,
+        details: "n8n, MCP (Model Context Protocol), connecteurs métier"
+      },
+      {
+        description: "Connecteurs outils métier",
+        projectCount: 8,
+        details: "CRM, ERP, bases documentaires, APIs internes"
+      },
+      {
+        description: "Solutions vocales & Callbots",
+        projectCount: 3,
+        details: "LiveKit, Elevenlabs, Deepgram, Twilio"
       }
     ]
   },
@@ -30,107 +52,85 @@ export const skillsData: SkillWithUseCases[] = [
     name: "Frontend Stack",
     useCases: [
       {
-        description: "Applications React modernes",
-        projectCount: 6,
-        details: "SPA, SSR avec Next.js, TailwindCSS"
+        description: "Applications React & Next.js",
+        projectCount: 8,
+        details: "SPA, SSR, TailwindCSS, Vercel AI SDK"
       },
       {
         description: "Interfaces TypeScript",
-        projectCount: 6,
-        details: "Types stricts, meilleure maintenabilité"
+        projectCount: 7,
+        details: "Types stricts, composants réutilisables"
       },
       {
         description: "Déploiement Vercel",
-        projectCount: 3,
+        projectCount: 5,
         details: "CI/CD, optimisation des performances"
       }
     ]
   },
   {
-    category: "IA & Machine Learning",
-    icon: Bot,
-    name: "AI Solutions",
+    category: "Développement Backend",
+    icon: Code,
+    name: "Backend Stack",
     useCases: [
       {
-        description: "Intégrations LLM avancées",
-        projectCount: 7,
-        details: "OpenAI, Anthropic, modèles personnalisés"
+        description: "APIs Python & FastAPI",
+        projectCount: 6,
+        details: "REST, WebSockets, microservices"
       },
       {
-        description: "Agents autonomes",
-        projectCount: 2,
-        details: "Autogen, CrewAI, orchestration"
+        description: "Node.js & TypeScript",
+        projectCount: 5,
+        details: "APIs, workers, intégrations"
       },
       {
-        description: "Solutions vocales",
-        projectCount: 1,
-        details: "Elevenlabs, Deepgram, reconnaissance vocale"
+        description: "Bases de données",
+        projectCount: 8,
+        details: "PostgreSQL, MongoDB, Supabase, Qdrant"
       }
     ]
   },
   {
-    category: "Web Scraping & Automation",
-    icon: Terminal,
-    name: "Data Collection",
+    category: "LLMOps & Observabilité",
+    icon: Eye,
+    name: "LLMOps",
     useCases: [
       {
-        description: "Scraping à grande échelle",
-        projectCount: 10,
-        details: "Selenium, BeautifulSoup, monitoring de prix"
+        description: "Monitoring & Tracing",
+        projectCount: 5,
+        details: "LangSmith, tracing, feedback loops"
       },
       {
-        description: "Automatisation complexe",
-        projectCount: 3,
-        details: "Make, Zapier, intégrations multi-services"
+        description: "Évaluation continue",
+        projectCount: 4,
+        details: "LLM-as-a-Judge, scoring des réponses"
       },
       {
-        description: "Collecte de données structurées",
-        projectCount: 12,
-        details: "APIs, bases de données, transformation"
+        description: "Mise en production IA",
+        projectCount: 6,
+        details: "CI/CD, Docker, déploiement continu"
       }
     ]
   },
   {
     category: "Cloud & Infrastructure",
     icon: Cloud,
-    name: "Azure Services",
+    name: "Cloud Services",
     useCases: [
       {
-        description: "Architecture Cloud Native",
+        description: "AWS & Cloud",
         projectCount: 5,
-        details: "Web Apps, Functions, Containers"
+        details: "EC2, Lambda, S3, services managés"
       },
       {
-        description: "Services cognitifs",
-        projectCount: 6,
-        details: "Form Recognizer, Computer Vision, LLMs"
+        description: "Conteneurisation",
+        projectCount: 4,
+        details: "Docker, déploiement automatisé"
       },
       {
-        description: "Infrastructure as Code",
-        projectCount: 2,
-        details: "Terraform, ARM templates, automatisation"
-      }
-    ]
-  },
-  {
-    category: "Data & Analytics",
-    icon: Database,
-    name: "Data Processing",
-    useCases: [
-      {
-        description: "Visualisation avancée",
-        projectCount: 10,
-        details: "PowerBI, Looker Studio, tableaux de bord"
-      },
-      {
-        description: "Pipelines de données",
-        projectCount: 8,
-        details: "BigQuery, MongoDB, ETL automatisé"
-      },
-      {
-        description: "Analyse prédictive",
-        projectCount: 2,
-        details: "Machine Learning, séries temporelles"
+        description: "Vercel & Plateformes",
+        projectCount: 5,
+        details: "Edge functions, serverless, CDN"
       }
     ]
   }

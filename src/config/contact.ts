@@ -1,7 +1,7 @@
 export const CONTACT_INFO = {
   cto: {
-    name: "Satya Nadella",
-    email: "satya.nadella@microsoft.com"
+    name: "Antonin Bourdelle",
+    email: "anto.bourdelle@gmail.com"
   },
   calendlyUrl: "https://calendly.com/anto-bourdelle/30min"
 };

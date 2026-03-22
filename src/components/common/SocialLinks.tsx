@@ -56,13 +56,13 @@ const SocialLinks = ({ variant = 'header', showPreviews = true }: SocialLinksPro
               <div className="space-y-1">
                 <h4 className="text-sm font-semibold text-foreground">@{githubInfo.username}</h4>
                 <p className="text-sm text-muted">
-                  Expert en IA & Data Analyse
+                  AI Operation Specialist | Python · React · LangChain · IA
                 </p>
                 <div className="flex items-center gap-2">
                   <Badge variant="outline">Python</Badge>
+                  <Badge variant="outline">LangChain</Badge>
                   <Badge variant="outline">React</Badge>
-                  <Badge variant="outline">FastAPI</Badge>
-                  <Badge variant="outline">IA</Badge>
+                  <Badge variant="outline">n8n</Badge>
                 </div>
               </div>
             </div>
@@ -117,17 +117,17 @@ const SocialLinks = ({ variant = 'header', showPreviews = true }: SocialLinksPro
               <div className="space-y-1">
                 <h4 className="text-sm font-semibold text-foreground">Antonin Bourdelle</h4>
                 <p className="text-sm text-muted">
-                  Expert en IA Générative & Data Science | Automatisation & Analyse de Données
+                  AI Operation Specialist | Agents IA · RAG · Multi-agents | GENIAL
                 </p>
                 <div className="flex flex-col gap-2">
                   <span className="text-sm text-foreground">
-                    🎯 Spécialisé en solutions IA & Data
+                    🤖 Conception & déploiement d'agents IA
                   </span>
                   <span className="text-sm text-foreground">
-                    🌍 Expérience internationale
+                    🛠️ RAG · LangChain · n8n · MCP
                   </span>
                   <span className="text-sm text-foreground">
-                    💼 Projets innovants
+                    📍 Bordeaux — GENIAL (Generative IA Lab)
                   </span>
                 </div>
               </div>

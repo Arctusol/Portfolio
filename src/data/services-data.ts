@@ -1,4 +1,4 @@
-import { Bot, Database, LineChart, Code, Cloud, ArrowRight } from 'lucide-react';
+import { Bot, Code, Cloud, Phone, FileSearch, Users } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
 export interface Service {
@@ -11,78 +11,78 @@ export interface Service {
 
 const servicesList: Service[] = [
     {
-    titleKey: "services.list.ai.title",
+    titleKey: "services.list.agents.title",
     icon: Bot,
-    descriptionKey: "services.list.ai.description",
+    descriptionKey: "services.list.agents.description",
     featuresKeys: [
-        "services.list.ai.features.agents",
-        "services.list.ai.features.voice",
-        "services.list.ai.features.automation",
-        "services.list.ai.features.decision"
+        "services.list.agents.features.conversational",
+        "services.list.agents.features.multiagent",
+        "services.list.agents.features.orchestration",
+        "services.list.agents.features.connectors"
     ],
-    technologies: ["OpenAI", "HuggingFace", "LiveKit", "Elevenlabs", "Langchain", "Autogen", "CrewAI"]
+    technologies: ["LangChain", "n8n", "MCP", "OpenAI", "Anthropic", "Mistral", "Vercel AI SDK"]
     },
 
   {
-    titleKey: "services.list.scraping.title",
+    titleKey: "services.list.custom_apps.title",
     icon: Code,
-    descriptionKey: "services.list.scraping.description",
+    descriptionKey: "services.list.custom_apps.description",
     featuresKeys: [
-      "services.list.scraping.features.extraction",
-      "services.list.scraping.features.cleaning",
-      "services.list.scraping.features.integration",
-      "services.list.scraping.features.automation"
+      "services.list.custom_apps.features.fullstack",
+      "services.list.custom_apps.features.integration",
+      "services.list.custom_apps.features.dashboards",
+      "services.list.custom_apps.features.deployment"
     ],
-    technologies: ["Python", "Selenium", "BeautifulSoup", "Make", "Zapier", "PhantomBuster"]
+    technologies: ["Next.js", "React", "TypeScript", "Python", "Supabase", "PostgreSQL", "Vercel"]
   },
   {
-    titleKey: "services.list.data.title",
-    icon: LineChart,
-    descriptionKey: "services.list.data.description",
+    titleKey: "services.list.callbots.title",
+    icon: Phone,
+    descriptionKey: "services.list.callbots.description",
     featuresKeys: [
-      "services.list.data.features.dashboards",
-      "services.list.data.features.reports",
-      "services.list.data.features.visualizations",
-      "services.list.data.features.kpis"
+      "services.list.callbots.features.voice",
+      "services.list.callbots.features.recognition",
+      "services.list.callbots.features.integration",
+      "services.list.callbots.features.analytics"
     ],
-    technologies: ["BigQuery", "PowerBI", "Looker", "Python", "SQL"]
+    technologies: ["LiveKit", "Elevenlabs", "Deepgram", "Twilio", "OpenAI"]
   },
 
   {
-    titleKey: "services.list.growth.title",
-    icon: ArrowRight,
-    descriptionKey: "services.list.growth.description",
+    titleKey: "services.list.rag.title",
+    icon: FileSearch,
+    descriptionKey: "services.list.rag.description",
     featuresKeys: [
-      "services.list.growth.features.scraping",
-      "services.list.growth.features.campaigns",
-      "services.list.growth.features.conversion",
-      "services.list.growth.features.segmentation"
+      "services.list.rag.features.pipeline",
+      "services.list.rag.features.vectorsearch",
+      "services.list.rag.features.datastore",
+      "services.list.rag.features.evaluation"
     ],
-    technologies: ["Lemlist", "La Growth Machine", "Sales Navigator", "Web Scraping", "Zapier", "Make"]
+    technologies: ["Qdrant", "ChromaDB", "Supabase", "LangChain", "LangSmith", "Python"]
   },
   {
-    titleKey: "services.list.crm.title",
-    icon: Database,
-    descriptionKey: "services.list.crm.description",
+    titleKey: "services.list.consulting.title",
+    icon: Users,
+    descriptionKey: "services.list.consulting.description",
     featuresKeys: [
-      "services.list.crm.features.agile",
-      "services.list.crm.features.training",
-      "services.list.crm.features.audit",
-      "services.list.crm.features.optimization"
+      "services.list.consulting.features.usecase",
+      "services.list.consulting.features.training",
+      "services.list.consulting.features.adoption",
+      "services.list.consulting.features.audit"
     ],
-    technologies: ["HubSpot", "Airtable", "Jira", "Notion", "Asana", "Monday"]
+    technologies: ["Cadrage IA", "Formation", "Conduite du changement", "Gestion de projet"]
   },
   {
     titleKey: "services.list.cloud.title",
     icon: Cloud,
     descriptionKey: "services.list.cloud.description",
     featuresKeys: [
-      "services.list.cloud.features.webapps",
-      "services.list.cloud.features.cognitive",
-      "services.list.cloud.features.infrastructure",
-      "services.list.cloud.features.containers"
+      "services.list.cloud.features.aws",
+      "services.list.cloud.features.docker",
+      "services.list.cloud.features.cicd",
+      "services.list.cloud.features.monitoring"
     ],
-    technologies: ["Azure Web Apps", "Azure Functions", "Azure Document Intelligence", "Azure VM"]
+    technologies: ["AWS", "Docker", "Vercel", "LangSmith", "GitHub Actions"]
   },
 ];
 

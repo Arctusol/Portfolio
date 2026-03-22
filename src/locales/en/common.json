@@ -7,10 +7,10 @@
     "contact": "Contact"
   },
   "hero": {
-    "_title": "Digital & Innovative Solutions",
-    "_subtitle": "Expert in Data Analysis, Generative AI & Automation",
-    "title": "Welcome to my profile",
-    "subtitle": "I'm Antonin, an expert in artificial intelligence and data science. Passionate about technological innovation, I've developed numerous solutions powered by generative AI to transform complex ideas into concrete, efficient applications.",
+    "_title": "AI Agents & Custom Applications",
+    "_subtitle": "AI Operation Specialist | AI Agent Design & Deployment",
+    "title": "AI Operation Specialist",
+    "subtitle": "I'm Antonin, AI Operation Specialist at GENIAL (Generative IA Lab). I design and deploy AI agents, callbots and custom applications connected to business tools — from use case framing to production deployment — for mid-size companies in tourism, software publishing, nutraceuticals, retail and public investment.",
     "cta": {
       "services": "Discover my services",
       "contact": "Contact me"
@@ -20,64 +20,64 @@
     "title": "My Services",
     "description": "Explore my range of services and expertise",
     "list": {
+      "agents": {
+        "title": "AI Agents & Chatbots",
+        "description": "Design and deployment of conversational agents connected to business tools",
+        "features": {
+          "conversational": "Intelligent conversational agents",
+          "multiagent": "Orchestrated multi-agent systems",
+          "orchestration": "Orchestration via n8n & MCP",
+          "connectors": "CRM, ERP & business tool connectors"
+        }
+      },
+      "custom_apps": {
+        "title": "Custom AI Applications",
+        "description": "Full-Stack applications integrating LLMs, connected to client data and tools",
+        "features": {
+          "fullstack": "Next.js & React apps with integrated AI",
+          "integration": "Business tool integration (CRM, ERP, document bases)",
+          "dashboards": "Smart dashboards & analytics",
+          "deployment": "Deployment & production rollout"
+        }
+      },
+      "callbots": {
+        "title": "Callbots & Voice Solutions",
+        "description": "Voice assistants and callbots integrated with existing infrastructure",
+        "features": {
+          "voice": "High-quality voice synthesis",
+          "recognition": "Real-time speech recognition",
+          "integration": "Telephony & CRM integration",
+          "analytics": "Conversation analytics & reporting"
+        }
+      },
+      "rag": {
+        "title": "RAG & Document Management",
+        "description": "RAG pipelines and vector databases to leverage your business data",
+        "features": {
+          "pipeline": "Custom RAG pipelines",
+          "vectorsearch": "Vector Search & vector databases",
+          "datastore": "Specialized datastores (PDF, Excel, video)",
+          "evaluation": "Continuous evaluation & optimization"
+        }
+      },
+      "consulting": {
+        "title": "Consulting & Change Management",
+        "description": "AI use case identification, team training and adoption support",
+        "features": {
+          "usecase": "High-ROI use case identification",
+          "training": "Enterprise AI training",
+          "adoption": "AI adoption support",
+          "audit": "Process audit & recommendations"
+        }
+      },
       "cloud": {
-        "title": "Azure Cloud Solutions",
-        "description": "Implementation and management of Azure cloud solutions",
+        "title": "Cloud & Infrastructure",
+        "description": "Deployment, containerization and observability of AI solutions in production",
         "features": {
-          "webapps": "Azure Web Apps & Functions",
-          "cognitive": "Cognitive Services & OCR",
-          "infrastructure": "Cloud Infrastructure",
-          "containers": "Virtual Machines & Containers"
-        }
-      },
-      "scraping": {
-        "title": "Data Scraping & Automation",
-        "description": "Data extraction and flow automation",
-        "features": {
-          "extraction": "Web Data Extraction",
-          "cleaning": "Data Cleaning & Processing",
-          "integration": "API Integration",
-          "automation": "Task Automation"
-        }
-      },
-      "data": {
-        "title": "Data Analysis & Visualization",
-        "description": "Business intelligence and data visualization solutions",
-        "features": {
-          "dashboards": "Interactive Dashboards",
-          "reports": "Automated Reports",
-          "visualizations": "Data Visualizations",
-          "kpis": "KPI Tracking & Analysis"
-        }
-      },
-      "ai": {
-        "title": "AI Solutions",
-        "description": "Custom AI solutions and integrations",
-        "features": {
-          "agents": "AI Agents & Assistants",
-          "voice": "Voice & Speech Solutions",
-          "automation": "AI-Powered Automation",
-          "decision": "Decision Support Systems"
-        }
-      },
-      "growth": {
-        "title": "Business & Automation",
-        "description": "Business growth and process automation",
-        "features": {
-          "scraping": "Lead Generation",
-          "campaigns": "Marketing Campaigns",
-          "conversion": "Conversion Optimization",
-          "segmentation": "Customer Segmentation"
-        }
-      },
-      "crm": {
-        "title": "CRM & Project Management",
-        "description": "CRM implementation and optimization",
-        "features": {
-          "agile": "Agile Project Management",
-          "training": "Team Training",
-          "audit": "Process Audit",
-          "optimization": "Workflow Optimization"
+          "aws": "AWS & managed cloud services",
+          "docker": "Docker containerization",
+          "cicd": "CI/CD & continuous deployment",
+          "monitoring": "Observability & LLMOps (LangSmith, tracing)"
         }
       }
     }

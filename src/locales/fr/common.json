@@ -7,10 +7,10 @@
     "contact": "Contact"
   },
   "hero": {
-    "_title": "Solutions Digitales & Innovantes",
-    "_subtitle": "Expert en Data Analyse, IA Générative & Automatisation",
-    "title": "Bienvenue sur mon profil",
-    "subtitle": "Je m'appelle Antonin, expert en intelligence artificielle et en science des données. Passionné par l'innovation technologique, j'ai développé de nombreuses solutions basées sur l'IA générative pour transformer des idées complexes en applications concrètes et efficaces.",
+    "_title": "Agents IA & Applications sur mesure",
+    "_subtitle": "AI Operation Specialist | Conception & Déploiement d'Agents IA",
+    "title": "AI Operation Specialist",
+    "subtitle": "Je m'appelle Antonin, AI Operation Specialist chez GENIAL (Generative IA Lab). Je conçois et déploie des agents IA, des callbots et des applications sur mesure connectées aux outils métier — du cadrage du use case à la mise en production — pour des ETI et PME dans le tourisme, l'édition logicielle, la nutraceutique, la distribution et l'investissement public.",
     "cta": {
       "services": "Découvrir mes services",
       "contact": "Me contacter"
@@ -20,64 +20,64 @@
     "title": "Mes services",
     "description": "Découvrez ma gamme de services et mon expertise",
     "list": {
+      "agents": {
+        "title": "Agents IA & Chatbots",
+        "description": "Conception et déploiement d'agents conversationnels connectés aux outils métier",
+        "features": {
+          "conversational": "Agents conversationnels intelligents",
+          "multiagent": "Systèmes multi-agents orchestrés",
+          "orchestration": "Orchestration via n8n & MCP",
+          "connectors": "Connecteurs CRM, ERP & outils métier"
+        }
+      },
+      "custom_apps": {
+        "title": "Applications IA sur mesure",
+        "description": "Applications Full-Stack intégrant des LLM, connectées aux données et outils du client",
+        "features": {
+          "fullstack": "Applications Next.js & React avec IA intégrée",
+          "integration": "Connexion aux outils métier (CRM, ERP, bases documentaires)",
+          "dashboards": "Tableaux de bord intelligents & analytics",
+          "deployment": "Déploiement et mise en production"
+        }
+      },
+      "callbots": {
+        "title": "Callbots & Solutions vocales",
+        "description": "Assistants vocaux et callbots intégrés aux infrastructures existantes",
+        "features": {
+          "voice": "Synthèse vocale haute qualité",
+          "recognition": "Reconnaissance vocale en temps réel",
+          "integration": "Intégration téléphonie & CRM",
+          "analytics": "Analytics et reporting des conversations"
+        }
+      },
+      "rag": {
+        "title": "RAG & Gestion documentaire",
+        "description": "Pipelines RAG et bases vectorielles pour exploiter vos données métier",
+        "features": {
+          "pipeline": "Pipelines RAG sur mesure",
+          "vectorsearch": "Vector Search & bases vectorielles",
+          "datastore": "Datastores spécialisés (PDF, Excel, vidéo)",
+          "evaluation": "Évaluation et optimisation continue"
+        }
+      },
+      "consulting": {
+        "title": "Cadrage & Conduite du changement",
+        "description": "Identification des use cases IA, formation des équipes et accompagnement à l'adoption",
+        "features": {
+          "usecase": "Identification des use cases à fort ROI",
+          "training": "Formation en entreprise à l'IA",
+          "adoption": "Accompagnement à l'adoption IA",
+          "audit": "Audit des processus & recommandations"
+        }
+      },
       "cloud": {
-        "title": "Solutions Cloud Azure",
-        "description": "Implémentation et gestion de solutions cloud Azure",
+        "title": "Cloud & Infrastructure",
+        "description": "Déploiement, conteneurisation et observabilité des solutions IA en production",
         "features": {
-          "webapps": "Azure Web Apps & Functions",
-          "cognitive": "Services Cognitifs & OCR",
-          "infrastructure": "Infrastructure Cloud",
-          "containers": "Machines Virtuelles & Containers"
-        }
-      },
-      "scraping": {
-        "title": "Data Scraping & Automatisation",
-        "description": "Extraction de données et automatisation de flux",
-        "features": {
-          "extraction": "Extraction de données web",
-          "cleaning": "Nettoyage et traitement des données",
-          "integration": "Intégration API",
-          "automation": "Automatisation des tâches"
-        }
-      },
-      "data": {
-        "title": "Analyse & Visualisation de données",
-        "description": "Solutions de business intelligence et visualisation de données",
-        "features": {
-          "dashboards": "Tableaux de bord interactifs",
-          "reports": "Rapports automatisés",
-          "visualizations": "Visualisations de données",
-          "kpis": "Suivi et analyse des KPIs"
-        }
-      },
-      "ai": {
-        "title": "Solutions IA",
-        "description": "Solutions et intégrations IA personnalisées",
-        "features": {
-          "agents": "Agents IA & Assistants",
-          "voice": "Solutions vocales",
-          "automation": "Automatisation par IA",
-          "decision": "Systèmes d'aide à la décision"
-        }
-      },
-      "growth": {
-        "title": "Prospection & Automatisation",
-        "description": "Croissance commerciale et automatisation des processus",
-        "features": {
-          "scraping": "Génération de leads",
-          "campaigns": "Campagnes marketing",
-          "conversion": "Optimisation des conversions",
-          "segmentation": "Segmentation client"
-        }
-      },
-      "crm": {
-        "title": "CRM & Gestion de projet",
-        "description": "Implémentation et optimisation CRM",
-        "features": {
-          "agile": "Gestion de projet Agile",
-          "training": "Formation des équipes",
-          "audit": "Audit des processus",
-          "optimization": "Optimisation des workflows"
+          "aws": "AWS & services cloud managés",
+          "docker": "Conteneurisation Docker",
+          "cicd": "CI/CD & déploiement continu",
+          "monitoring": "Observabilité & LLMOps (LangSmith, tracing)"
         }
       }
     }
