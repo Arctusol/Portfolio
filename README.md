@@ -8,7 +8,7 @@
 </div>
 
 Une expérience immersive dans l'univers de mes compétences et projets numériques.
-
+[![My GitFut card](https://gitfut.com/Arctusol.png)](https://gitfut.com/Arctusol)
 ## 🌌 Aperçu
 
 Ce portfolio interactif vous invite à explorer mon univers professionnel à travers une interface futuriste et immersive. Naviguez entre mes projets et compétences dans un environnement spatial généré avec Three.js, où chaque section révèle une nouvelle dimension de mon expertise en IA générative et analyse de données.
